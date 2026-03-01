@@ -1,0 +1,38 @@
+/* Figma: Rectangle 2 - Input styling */
+.form-field {
+  margin-bottom: 1.25rem;
+}
+
+.form-label {
+  display: block;
+  font-family: var(--font-montserrat);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 43px;
+  color: var(--text-dark);
+  margin-bottom: 0.25rem;
+}
+
+.form-input {
+  width: 100%;
+  height: 48px;
+  padding: 0 1rem;
+  background: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: 12px;
+  font-family: var(--font-inter);
+  font-size: 15px;
+  color: var(--text-dark);
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+
+.form-input::placeholder {
+  color: var(--text-muted);
+  letter-spacing: -0.408px;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+}

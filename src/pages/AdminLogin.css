@@ -1,0 +1,109 @@
+/* Admin Login - Figma: centered layout */
+.admin-login-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, rgba(53, 65, 94, 0.84) 0%, rgba(53, 65, 94, 0.9) 100%);
+  background-image: 
+    linear-gradient(180deg, rgba(53, 65, 94, 0.84) 0%, rgba(53, 65, 94, 0.9) 100%),
+    url('../../Images/NcBuilding2.jpg');
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.admin-login-container {
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+.admin-logos {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  
+}
+
+.admin-logo {
+  width: 110px;
+  height: 107px;
+  margin: 0 auto 1rem;
+  
+  border-radius: 50%;
+  background-image: url('../../Images/nc_logo.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 90%;
+  display: block;
+  margin-right: 0.01rem;
+  margin-top: 1.00rem;
+}
+
+.admin-logo-alt {
+  width: 110px;
+  height: 107px;
+  border-radius: 50%;
+  background-image: url('../../Logos/Osa.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 90%;
+  display: block;
+  margin-right: 8.00rem;
+}
+
+.admin-school-name {
+  font-family: var(--font-inter);
+  font-weight: 700;
+  font-size: 23px;
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.admin-osa {
+  font-family: var(--font-inter);
+  font-weight: 600;
+  font-size: 15px;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+.admin-divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.25);
+  margin: 1.00rem auto 1.30rem;
+  
+}
+
+.admin-welcome {
+  font-family: var(--font-montserrat);
+  font-weight: 800;
+  font-size: 36px;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+.admin-form .form-label {
+  color: white;
+  text-align: left;
+}
+
+.admin-forgot {
+  display: block;
+  color: #31C7FD;
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 1rem;
+  text-decoration: none;
+  text-align: right;
+  
+}
+
+.admin-forgot:hover {
+  text-decoration: underline;
+}
+
+

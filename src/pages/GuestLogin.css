@@ -1,0 +1,102 @@
+/* Guest Log in - Figma node 192-207, 736-891 */
+/* https://www.figma.com/design/mCTmyhf7gsD3juWiEY03Dz/IS-SYSTEM-PROJECT?node-id=192-207 */
+/* https://www.figma.com/design/mCTmyhf7gsD3juWiEY03Dz/IS-SYSTEM-PROJECT?node-id=736-891 */
+
+.guest-login-page .auth-container {
+  min-height: 774px;
+  max-width: 1113px;
+}
+
+.guest-login-page .auth-form-panel {
+  padding: 1.5rem 2rem 2rem;
+}
+
+.guest-login-page .auth-title {
+  font-family: var(--font-montserrat);
+  font-weight: 700;
+  font-size: clamp(26px, 3vw, 32px);
+  line-height: 1.2;
+  color: #3D3F44;
+  margin-bottom: 1rem;
+}
+
+.guest-login-page .auth-subtitle-text {
+  font-family: var(--font-inter);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--text-dark);
+  margin-bottom: 1.25rem;
+}
+
+.guest-login-page .form-label {
+  color: var(--text-dark);
+}
+
+.guest-login-page .form-input {
+  width: 100%;
+  max-width: 100%;
+  height: 48px;
+  padding: 0 1rem;
+  background: #F3F4F6;
+  border: 1px solid #C7CCD4;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.guest-login-page .form-input:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 1px rgba(0, 152, 239, 0.25);
+}
+
+.guest-login-page .guest-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  max-width: 419px;
+}
+
+.guest-login-page .guest-buttons .btn-secondary {
+  flex: 1;
+  max-width: 207px;
+  height: 48px;
+  border-radius: 20px;
+  border: 1px solid #E0E0E0;
+  background: #FFFFFF;
+  color: #3D3F44;
+  font-size: 16px;
+  line-height: 1.2;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.guest-login-page .guest-buttons .btn-primary {
+  flex: 1;
+  max-width: 209px;
+  height: 48px;
+  background: var(--button-blue);
+  border-radius: 20px;
+  color: #FFFFFF;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.guest-login-page .guest-buttons .btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 600px) {
+  .guest-login-page .auth-form-panel {
+    padding: 1.5rem 1.25rem;
+  }
+  .guest-login-page .form-input {
+    max-width: 100%;
+  }
+  .guest-login-page .guest-buttons {
+    flex-direction: column;
+    max-width: 100%;
+  }
+  .guest-login-page .guest-buttons .btn {
+    max-width: 100%;
+  }
+}
